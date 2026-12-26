@@ -1,21 +1,19 @@
-# Agile-Team-Project
+# Wordslay-CS
 *Mini project for Agile practical*.
-#Online Library Management System
 
 ##Project Description
-A web application to search, issue and return books, developed as part of the T.Y.B.Sc. (CS) Agile Process practical using Scrum.
+A web application to learn computer science in an interactive and fun way through guessing a word as part of the T.Y.B.Sc(CS) Agile Process Practical using Scrum
 
 ##Team Members
--Student A (Product Owner)
--Student B (Scrum Master)
--Student C (Developer)
--Student D (Developer)
--Student E (Tester)
+-Sakshi Suryawanshi (Tester)
+-Sanjusha Patil (Designer)
+-Chaitali Nerkar (Developer)
 
 ##Tools and Technologies
 -Python(flask),HTML/CSS,SQLite
 -GitHub(repository,Projects board,Actions)
+-Markdown for documentation 
 
 ##Branching Strategy
--`main`:stable code
+-`main`:Stable code
 -`feature/*`:individual features,merged by pull request
